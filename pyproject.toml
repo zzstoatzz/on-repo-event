@@ -1,0 +1,10 @@
+[project]
+name = "on-repo-event"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "claude-code-sdk>=0.0.20",
+    "prefect>=3.4.14",
+]
